@@ -10,7 +10,7 @@ Attract mode serves to attract players to the game by showcasing its features an
 After inserting coins or pressing the start button, players are presented with the main menu.
 The main menu shows hight scores, and includes options such as "Press Start Button" that initiates gameplay.
 
-![Pac-Man Main Menu](https://fs-prod-cdn.nintendo-europe.com/media/images/06_screenshots/games_5/virtual_console_nintendo_3ds_4/3dsvirtualconsole_pacman_nes/3DSVirtualConsole_NES_PacMan_01.bmp)
+![Pac-Man Main Menu](https://github.com/MarcBlanquezPadilla/Pac-Man/blob/main/WikiFiles/MainMenu.png?raw=true)
 
 # Gameplay
 Once the player selects "Start Game" from the main menu, the gameplay begins.
