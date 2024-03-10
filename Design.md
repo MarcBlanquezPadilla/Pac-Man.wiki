@@ -81,3 +81,14 @@ Level Progression:
 * Description: Pac-Man progresses through levels by eating dots and avoiding ghosts.
 * Events: Level completion occurs when all dots are eaten or when Pac-Man loses all lives.
 * Actions: Transition to the next level upon completing objectives or handle game over conditions.
+
+# Controls
+In the original arcade version of Pac-Man, players typically used a joystick and a single button for controls:
+
+Joystick: The joystick is used to control Pac-Man's movement throughout the maze. Players can push the joystick in four directions: up, down, left, and right. Pac-Man moves in the direction corresponding to the movement of the joystick.
+
+Button: The button, often located on the control panel next to the joystick, is used to start the game at the beginning or to insert credits to continue playing after losing a life.
+
+These simple controls allow players to navigate Pac-Man through the maze, avoiding ghosts and eating dots to progress through the game. The intuitive joystick movement and single-button interface make the game accessible to players of all ages and skill levels.
+
+![Pac-Man Controls](https://www.libertygames.co.uk/images/gallery/6091/12478-pacman-couchcade-front-and-back.jpg)
