@@ -43,7 +43,7 @@ The original Pac-Man arcade machine operated on custom-designed hardware meticul
 Following its arcade debut, Pac-Man underwent numerous adaptations and versions across various gaming platforms. One notable iteration is "Ms. Pac-Man" (1981), widely hailed as one of the greatest arcade games of all time. Introducing new mazes, enhanced gameplay mechanics, and heightened complexity, Ms. Pac-Man further solidified Pac-Man's status as a cultural icon.
 
 Pac-Man transcended the confines of arcades, making its way onto home gaming consoles such as the Atari 2600, Nintendo Entertainment System (NES), and various personal computers. These adaptations broadened Pac-Man's reach, enabling players to enjoy the game's excitement from the comfort of their homes and fueling its popularity among a wider audience.
-![Atari 2600](https://upload.wikimedia.org/wikipedia/commons/b/b9/Atari-2600-Wood-4Sw-Set.jpg)
+![Atari 2600](https://guide-images.cdn.ifixit.com/igi/lIZaXJGSVEBmkevv.medium)
 
 In the digital age, Pac-Man found renewed vitality on smartphones, tablets, and online platforms, thanks to the advent of digital distribution channels and mobile gaming. Various adaptations and remakes of Pac-Man emerged, allowing new generations of players to revel in the timeless allure of this iconic game.
 
