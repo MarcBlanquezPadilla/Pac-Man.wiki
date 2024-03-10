@@ -26,4 +26,4 @@ The game continues until Pac-Man either successfully clears all the dots from th
 
 ## Index
 
-* [Fredi223](https://github.com/Fredi223)
+* [General analysis](https://github.com/Fredi223)
