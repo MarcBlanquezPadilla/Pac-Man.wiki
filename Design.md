@@ -50,8 +50,7 @@ The differences between levels, while subtle, contribute to the game's progressi
 
 ## Player Characters:
 1. Pac-Man:
-Description: Controlled by the player, Pac-Man navigates the maze and consumes dots.
-Events: Player inputs (arrow keys, joystick movements) control Pac-Man's movements.
+Description: Controlled by the player, Pac-Man navigates the maze and consumes dots.Events: Player inputs (arrow keys, joystick movements) control Pac-Man's movements.
 Actions: Pac-Man moves in four directions (up, down, left, right), eating dots and avoiding ghosts.
 
 ## Non-Player Characters:
