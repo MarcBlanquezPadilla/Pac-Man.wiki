@@ -91,4 +91,4 @@ Button: The button, often located on the control panel next to the joystick, is 
 
 These simple controls allow players to navigate Pac-Man through the maze, avoiding ghosts and eating dots to progress through the game. The intuitive joystick movement and single-button interface make the game accessible to players of all ages and skill levels.
 
-![Pac-Man Controls](https://www.libertygames.co.uk/images/gallery/6091/12478-pacman-couchcade-front-and-back.jpg)
+![Pac-Man Controls](https://www.mikesarcade.com/estore/photos/CPPACFULL.jpg)
