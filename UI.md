@@ -18,8 +18,7 @@ During gameplay, only lives and high score are shown at the top, there are no ad
 
 ![Gameplay](https://github.com/MarcBlanquezPadilla/Pac-Man/assets/102283326/d7a00361-4e0e-420f-8144-5d525f5aa88b)
 
-
 # End Game/GameOver
-When the player loses all lives, the game transitions to the end game or game over screen.
-The game over screen typically displays the player's final score, along with options to insert additional coins to continue playing or to return to the main menu.
-If the player achieves a high score, they may be prompted to enter their initials.
+When the player dies, an animation starts in which Pacman disappears and the text game over appears in the center of the screen. The player is then redirected to the main menu.
+
+![Game Over](https://github.com/MarcBlanquezPadilla/Pac-Man/assets/102283326/04c68b3b-f604-4477-a4e7-eb7a4252d842)
