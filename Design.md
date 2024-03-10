@@ -24,7 +24,7 @@ Despite his simple appearance, Pac-Man has a distinct personality. He exudes che
 
 The original Pac-Man arcade game released in 1980 features a total of 256 levels. However, due to a programming limitation, only 255 levels are actually playable. This is because of an integer overflow issue in the game's code, which occurs after completing level 255.
 
-![Pac-Man Bug](https://hackaday.com/wp-content/uploads/2017/09/level256.png?w=400)
+![Pac-Man Levels](https://hackaday.com/wp-content/uploads/2017/09/level256.png?w=400)
 
 The differences between levels, while subtle, contribute to the game's progressive challenge and variety. Here are the key distinctions between levels in the original Pac-Man:
 
