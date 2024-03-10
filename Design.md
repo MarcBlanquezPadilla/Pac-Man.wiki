@@ -60,30 +60,29 @@ Ghosts (Blinky, Pinky, Inky, Clyde):
 * Actions: Ghosts move through the maze, changing directions and chasing Pac-Man strategically.
 
 ## Room Objects:
-Maze Walls:
+1. Maze Walls:
 * Description: Form the boundaries of the maze and obstruct Pac-Man and ghosts.
 * Events: Maze walls block movement for Pac-Man and ghosts, influencing their navigation.
 * Actions: Pac-Man changes direction upon colliding with maze walls, while ghosts adjust their paths to avoid walls.
 
-## Scoring/Health Objects:
-1. Dots:
+2. Dots:
 * Description: Small pellets scattered throughout the maze for Pac-Man to eat.
 * Events: Pac-Man consumes dots upon contact, incrementing the score.
 * Actions: Eating dots reduces the number remaining in the maze and contributes to the player's score.
 
-2. Power Pellets:
+3. Power Pellets:
 * Description: Larger pellets that grant Pac-Man temporary invincibility and the ability to eat ghosts.
 * Events: Pac-Man collects power pellets upon contact, triggering a temporary power-up state.
 * Actions: Eating power pellets turns ghosts vulnerable, allowing Pac-Man to eat them for extra points.
 
 ## Controller Objects:
-1. Input Devices:
+Input Devices:
 * Description: Keyboards, joysticks, or gamepads used by the player to control Pac-Man.
 * Events: Player inputs (arrow keys, joystick movements) trigger movements and actions for Pac-Man.
 * Actions: Transmit player input to the game engine, influencing Pac-Man's movements and interactions.
 
 ## Game Flow:
-1. Level Progression:
+Level Progression:
 * Description: Pac-Man progresses through levels by eating dots and avoiding ghosts.
 * Events: Level completion occurs when all dots are eaten or when Pac-Man loses all lives.
 * Actions: Transition to the next level upon completing objectives or handle game over conditions.
