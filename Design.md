@@ -26,23 +26,13 @@ The original Pac-Man arcade game released in 1980 features a total of 256 levels
 
 ![Pac-Man Levels](https://hackaday.com/wp-content/uploads/2017/09/level256.png?w=400)
 
-The differences between levels, while subtle, contribute to the game's progressive challenge and variety. Here are the key distinctions between levels in the original Pac-Man:
-
-* **Maze Layout:** Each level features a unique maze layout with varying patterns of corridors, intersections, and dots. While the overall structure remains similar, slight modifications in maze design can impact gameplay strategies.
-
-* **Number and Arrangement of Dots:** The number and arrangement of dots (or "pac-dots") vary from one level to another. Some levels may have more dots than others, and their placement can influence the player's route and timing in clearing the maze.
-
-* **Introduction of Power Pellets:** Power pellets, which grant Pac-Man temporary invincibility and turn ghosts blue, are strategically placed throughout the maze. The introduction and placement of power pellets may differ between levels, affecting the player's ability to clear paths and eat ghosts.
-
-![Pac-Man Bug](https://hips.hearstapps.com/hmg-prod/images/pacmanmazes-1603133061.jpg?crop=0.888888888888889xw:1xh;center,top&resize=1200:*)
+Overall difficulty tends to increase gradually as players advance through levels. The differences between levels, while subtle, contribute to the game's progressive challenge and variety. Here are the key distinctions between levels in the original Pac-Man:
 
 * **Ghosts' Behavior and Speed:** While the basic behavior patterns of Blinky, Pinky, Inky, and Clyde remain consistent, the ghosts' speed and aggressiveness may increase as players progress through levels. Ghosts may become faster or exhibit more unpredictable movements, adding complexity and challenge.
 
 * **Fruit Appearance:** Bonus fruit occasionally appears in the maze, providing additional points when collected by Pac-Man. The type of fruit and its timing vary between levels, offering opportunities for extra points and strategic decisions.
 
 ![Pac-Man Fruits](https://www.pngitem.com/pimgs/m/15-154688_pacman-fruit-png-pac-man-fruit-transparent-png.png)
-
-* **Difficulty Scaling:** Overall difficulty tends to increase gradually as players advance through levels. Challenges may intensify with more intricate maze layouts, faster ghost speeds, and higher point requirements for extra lives.
 
 * **Intermission Screens:** In-between certain levels, Pac-Man features humorous intermission screens that provide brief animations or insights into the game's characters and story. These intermissions offer breaks between gameplay segments and add charm to the overall experience.
 
