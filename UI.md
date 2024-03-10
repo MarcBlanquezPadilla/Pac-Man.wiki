@@ -14,7 +14,7 @@ The main menu shows hight scores, and includes options such as "Press Start Butt
 
 # Gameplay
 Once the player selects "Start Game" from the main menu, the gameplay begins.
-During gameplay, there are no additional menus unless the player loses all lives, in which case the game transitions to the end game screen.
+During gameplay, only lives and high score are shown at the top, there are no additional menus unless the player loses all lives, in which case the game transitions to the end game screen.
 
 # End Game/GameOver
 When the player loses all lives, the game transitions to the end game or game over screen.
