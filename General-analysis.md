@@ -1,4 +1,4 @@
-# Genre, Similar Games and Market Positioning:
+# Genre, Similar Games and Market Positioning
 Pac-Man stands as a timeless classic in the world of video gaming, pioneering the maze chase genre. Players control the titular character, navigating through mazes while gobbling up dots and avoiding colorful ghosts. Its simple yet addictive gameplay mechanics have captivated audiences for decades, earning Pac-Man a place in the pantheon of gaming legends.
 
 ![PacMan](https://static.wikia.nocookie.net/videojuego/images/2/2d/PacmanArcade.png/revision/latest?cb=20190531194837)
