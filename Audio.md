@@ -1,18 +1,25 @@
 Here's a list of the audio elements found in a Pac-Man game:
 
-[Audios in WAV](https://github.com/MarcBlanquezPadilla/Pac-Man/tree/main/Sounds/WAV%20format)
+# Music
 
-[Audios in OGG](https://github.com/MarcBlanquezPadilla/Pac-Man/tree/main/Sounds/WAV%20format)
+[Music in OGG format](https://github.com/MarcBlanquezPadilla/Pac-Man/tree/main/Sounds/Music)
 
-Each audio is played in the following circumstance:
+This tracks are played in the following circumstance:
+
+* **game_start:** Music played at the start of the game.
+* **intermission:** In the Cutscene where Pac-Man chases ghosts.
+
+# FX
+
+[Fx in WAV format](https://github.com/MarcBlanquezPadilla/Pac-Man/tree/main/Sounds/FX)
+
+Each sound is played in the following circumstance:
 
 * **credit:** Sound played while a credit is inserted.
 * **death:** Event triggered when Pac-Man dies.
 * **eat_fruit:**  Event triggered when Pac-Man eats fruits.
 * **eat_ghost:** Event triggered when Pac-Man eats a ghost.
 * **extended:** Event triggered when a new high score is achieved.
-* **game_start:** Music played at the start of the game.
-* **intermission:** Played in the Cutscene where Pac-Man chases ghosts.
 * **munch_1:** First Part of sound played while Pac-Man is eating.
 * **munch_2:** Second Part of sound played while Pac-Man is eating.
 * **power_pellet:** Event triggered when Pac-Man consumes a power pellet and becomes powered up.
