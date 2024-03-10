@@ -15,3 +15,6 @@ Pac-Man's influence extends beyond gaming, permeating popular culture with appea
 From the bustling arcades of the 1980s to modern gaming platforms like Steam and mobile devices, Pac-Man's enduring appeal remains as strong as ever. Its legacy continues to inspire new generations of gamers, ensuring that Pac-Man will forever hold a special place in the hearts of players worldwide.
 
 # Technical profile
+s
+# History of the game
+s
