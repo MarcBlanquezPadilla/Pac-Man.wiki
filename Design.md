@@ -47,3 +47,44 @@ The differences between levels, while subtle, contribute to the game's progressi
 * **Intermission Screens:** In-between certain levels, Pac-Man features humorous intermission screens that provide brief animations or insights into the game's characters and story. These intermissions offer breaks between gameplay segments and add charm to the overall experience.
 
 # Gameplay
+
+## Player Characters:
+1. Pac-Man:
+Description: Controlled by the player, Pac-Man navigates the maze and consumes dots.
+Events: Player inputs (arrow keys, joystick movements) control Pac-Man's movements.
+Actions: Pac-Man moves in four directions (up, down, left, right), eating dots and avoiding ghosts.
+
+## Non-Player Characters:
+1. Ghosts (Blinky, Pinky, Inky, Clyde):
+Description: Controlled by AI, ghosts chase Pac-Man and attempt to capture him.
+Events: Ghost AI determines their movements based on Pac-Man's position and predefined patterns.
+Actions: Ghosts move through the maze, changing directions and chasing Pac-Man strategically.
+
+## Room Objects:
+1. Maze Walls:
+Description: Form the boundaries of the maze and obstruct Pac-Man and ghosts.
+Events: Maze walls block movement for Pac-Man and ghosts, influencing their navigation.
+Actions: Pac-Man changes direction upon colliding with maze walls, while ghosts adjust their paths to avoid walls.
+
+## Scoring/Health Objects:
+1. Dots:
+Description: Small pellets scattered throughout the maze for Pac-Man to eat.
+Events: Pac-Man consumes dots upon contact, incrementing the score.
+Actions: Eating dots reduces the number remaining in the maze and contributes to the player's score.
+
+2. Power Pellets:
+Description: Larger pellets that grant Pac-Man temporary invincibility and the ability to eat ghosts.
+Events: Pac-Man collects power pellets upon contact, triggering a temporary power-up state.
+Actions: Eating power pellets turns ghosts vulnerable, allowing Pac-Man to eat them for extra points.
+
+## Controller Objects:
+1. Input Devices:
+Description: Keyboards, joysticks, or gamepads used by the player to control Pac-Man.
+Events: Player inputs (arrow keys, joystick movements) trigger movements and actions for Pac-Man.
+Actions: Transmit player input to the game engine, influencing Pac-Man's movements and interactions.
+
+## Game Flow:
+1. Level Progression:
+Description: Pac-Man progresses through levels by eating dots and avoiding ghosts.
+Events: Level completion occurs when all dots are eaten or when Pac-Man loses all lives.
+Actions: Transition to the next level upon completing objectives or handle game over conditions.
