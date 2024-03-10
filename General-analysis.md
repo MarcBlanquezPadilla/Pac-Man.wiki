@@ -1,8 +1,9 @@
 # Genre, Similar Games and Market Positioning:
 Pac-Man stands as a timeless classic in the world of video gaming, pioneering the maze chase genre. Players control the titular character, navigating through mazes while gobbling up dots and avoiding colorful ghosts. Its simple yet addictive gameplay mechanics have captivated audiences for decades, earning Pac-Man a place in the pantheon of gaming legends.
+![PacMan](https://static.wikia.nocookie.net/videojuego/images/2/2d/PacmanArcade.png/revision/latest?cb=20190531194837)
 
 In the realm of arcade gaming, Pac-Man has inspired numerous titles and spin-offs. Ms. Pac-Man, an acclaimed sequel, introduced new mazes and gameplay elements, further cementing Pac-Man's legacy. Other maze chase games like Dig Dug and Galaga share similar mechanics and have carved their own niches in gaming history. However, none have quite matched the cultural impact and widespread recognition of Pac-Man.
-![PacMan](https://static.wikia.nocookie.net/videojuego/images/2/2d/PacmanArcade.png/revision/latest?cb=20190531194837) ![Dig Dug and Galaga](https://1brokegamergirl.files.wordpress.com/2016/05/arcade_game_series_dig_dug_cover.jpg?w=640)
+![Dig Dug and Galaga](https://1brokegamergirl.files.wordpress.com/2016/05/arcade_game_series_dig_dug_cover.jpg?w=640)
 
 
 Pac-Man's success transcends mere sales figures; it has become a cultural phenomenon. Since its debut in 1980, Pac-Man has achieved unparalleled success in both the arcade and home console markets. With over 400,000 arcade cabinets sold worldwide and countless home console adaptations, Pac-Man has firmly entrenched itself in gaming history.
