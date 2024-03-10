@@ -1,6 +1,7 @@
 # Pacman
 ## Game Title
 ![Pacman](https://static.wikia.nocookie.net/pacman/images/2/2d/Pac-Man_Logo.PNG/revision/latest?cb=20211205205244)
+
 ## Game Description
 Pac-Man is an iconic arcade game released in 1980 by Namco (known as Bandai Namco Entertainment today). It quickly became a pop culture phenomenon and is regarded as one of the most influential video games of all time. Originally released in Japanese arcades, Pac-Man later found its way onto various gaming platforms, including home consoles like the Atari 2600, Nintendo Entertainment System (NES), and modern platforms like Steam and mobile devices.
 
@@ -13,3 +14,5 @@ To aid Pac-Man in his quest, players can strategically eat power pellets located
 The game continues until Pac-Man either successfully clears all the dots from the maze or loses all of his lives to the ghosts' relentless pursuit. With its simple yet addictive gameplay mechanics, vibrant graphics, and memorable characters, Pac-Man has left an indelible mark on the gaming industry and remains a beloved classic among players of all ages.
 
 ![Pacman GIF](https://j.gifs.com/mLG3kz.gif)
+
+## Members
