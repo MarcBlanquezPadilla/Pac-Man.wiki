@@ -11,5 +11,7 @@
 * power_pellet:
 * retreating:
 * siren_1:
-* siren_1:
-* siren_1:
+* siren_2:
+* siren_3:
+* siren_4:
+* siren_5:
