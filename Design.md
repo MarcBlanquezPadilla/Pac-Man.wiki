@@ -45,3 +45,5 @@ The differences between levels, while subtle, contribute to the game's progressi
 * **Difficulty Scaling:** Overall difficulty tends to increase gradually as players advance through levels. Challenges may intensify with more intricate maze layouts, faster ghost speeds, and higher point requirements for extra lives.
 
 * **Intermission Screens:** In-between certain levels, Pac-Man features humorous intermission screens that provide brief animations or insights into the game's characters and story. These intermissions offer breaks between gameplay segments and add charm to the overall experience.
+
+# Gameplay
