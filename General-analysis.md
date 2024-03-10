@@ -18,8 +18,6 @@ From the bustling arcades of the 1980s to modern gaming platforms like Steam and
 
 The original Pac-Man arcade machine, released in 1980, operated on relatively simple hardware compared to modern gaming systems. Here's a breakdown of its technical profile:
 
-![PacMan Arcade Machine](https://www.hbilliards.com/wp-content/uploads/2017/04/pacman-party-arcade-game-600x600.jpg)
-
 * **GPU (Graphics Processing Unit)**: Pac-Man did not utilize a traditional GPU as we understand it today. Instead, it relied on custom-designed video display controllers and hardware circuits to render the game's graphics. These circuits were optimized for handling 2D sprite-based graphics and were capable of displaying the maze, Pac-Man character, ghosts, and various game elements.
 
 * **Memory**: The memory configuration of the original Pac-Man arcade hardware was relatively limited compared to contemporary systems. It included ROM (Read-Only Memory) chips to store the game code and graphics data, as well as RAM (Random Access Memory) for temporary storage of game state and variables.
@@ -31,6 +29,8 @@ The original Pac-Man arcade machine, released in 1980, operated on relatively si
 * **Sound Hardware**: The original Pac-Man arcade cabinets were equipped with dedicated sound hardware to generate the game's iconic sound effects and music. The sound hardware included specialized chips for producing various sound effects, including Pac-Man's munching sounds, ghost movements, and the intermission music between levels.
 
 * **Input Devices**: Pac-Man arcade cabinets featured a joystick and buttons for player input. The joystick allowed players to control the movement of Pac-Man within the maze, while the buttons were used to start the game, navigate menus, and initiate gameplay actions.
+
+![PacMan Arcade Machine](https://www.gameroomshop.com/cdn/shop/products/Namco-Pac-Man-Arcade-Party-13-Games-Full-Size-Cabinet-Home-Edition-26-Monitor-Ms_-Pac-Man-Galaga-5.jpg?v=1658335513)
 
 # History of the game
 s
