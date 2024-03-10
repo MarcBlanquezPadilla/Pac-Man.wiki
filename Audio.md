@@ -1,4 +1,4 @@
-![Here](https://github.com/MarcBlanquezPadilla/Pac-Man/tree/main/Sounds) you can find all the audios in the pacman game
+[Here](https://github.com/MarcBlanquezPadilla/Pac-Man/tree/main/Sounds) you can find all the audios in the pacman game
 * credit: while a credit it's inserted
 * death: while pacman die
 * eat_fruit: while pacman eat fruits
