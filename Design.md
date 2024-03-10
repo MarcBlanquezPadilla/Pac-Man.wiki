@@ -48,13 +48,13 @@ The differences between levels, while subtle, contribute to the game's progressi
 
 # Gameplay
 
-## Player Characters:
-Pac-Man:
-* Description: Controlled by the player, Pac-Man navigates the maze and consumes dots.Events: Player inputs (arrow keys, joystick movements) control Pac-* Man's movements.
+## Characters:
+1. Pac-Man:
+* Description: Controlled by the player, Pac-Man navigates the maze and consumes dots.
+* Events: Player inputs (arrow keys, joystick movements) control Pac-Man's movements.
 * Actions: Pac-Man moves in four directions (up, down, left, right), eating dots and avoiding ghosts.
 
-## Non-Player Characters:
-Ghosts (Blinky, Pinky, Inky, Clyde):
+2. Ghosts (Blinky, Pinky, Inky, Clyde):
 * Description: Controlled by AI, ghosts chase Pac-Man and attempt to capture him.
 * Events: Ghost AI determines their movements based on Pac-Man's position and predefined patterns.
 * Actions: Ghosts move through the maze, changing directions and chasing Pac-Man strategically.
