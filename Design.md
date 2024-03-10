@@ -7,9 +7,7 @@ Pac-Man, a jovial yellow circle with an insatiable appetite, finds himself in a 
 
 ## Characters
 
-![Pac-Man Characters](https://nickcassway.com/designblog/wp-content/uploads/2019/01/SB00.jpg)
-
-* **PacMan:** At first glance, Pac-Man is a yellow, circular character with a triangular wedge cut out, resembling a mouth. His design is minimalist yet instantly recognizable, making him one of the most iconic characters in video game history.
+* **Pac-Man:** At first glance, Pac-Man is a yellow, circular character with a triangular wedge cut out, resembling a mouth. His design is minimalist yet instantly recognizable, making him one of the most iconic characters in video game history.
 Despite his simple appearance, Pac-Man has a distinct personality. He exudes cheerfulness and determination as he navigates through maze-like levels, munching on dots and avoiding the colorful ghosts that populate his world.
 
 * **Blinky (Red):** Also known as Shadow, Blinky is the leader of the ghost pack. He is aggressive and relentless in his pursuit of Pac-Man, often taking the most direct path towards him. Blinky's behavior adds a sense of urgency to the game, as players must constantly be aware of his movements to avoid being caught.
@@ -19,3 +17,5 @@ Despite his simple appearance, Pac-Man has a distinct personality. He exudes che
 * **Inky (Cyan):** Also called Bashful, Inky adds an element of unpredictability to the game. Inky's movements can be erratic, and he may sometimes team up with Blinky in their pursuit of Pac-Man. However, Inky's behavior can also be influenced by the position of Pac-Man and Pinky, making him less predictable than the other ghosts.
 
 * **Clyde (Orange):** Referred to as Pokey, Clyde is the most unpredictable of the ghosts. While he generally joins the chase like the others, he occasionally exhibits moments of hesitation and randomness in his movements. Clyde's behavior can catch players off guard, adding an element of surprise to the gameplay.
+
+![Pac-Man Characters](https://nickcassway.com/designblog/wp-content/uploads/2019/01/SB00.jpg)
