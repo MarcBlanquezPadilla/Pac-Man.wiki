@@ -12,11 +12,6 @@ The main menu shows hight scores, and includes options such as "Press Start Butt
 
 ![Pac-Man Main Menu](https://fs-prod-cdn.nintendo-europe.com/media/images/06_screenshots/games_5/virtual_console_nintendo_3ds_4/3dsvirtualconsole_pacman_nes/3DSVirtualConsole_NES_PacMan_01.bmp)
 
-# High Scores
-Accessing the high scores menu displays a list of top scores achieved by players.
-High scores may be sorted by score value or by player initials.
-Players may have the option to enter their initials when achieving a high score.
-
 # Gameplay
 Once the player selects "Start Game" from the main menu, the gameplay begins.
 During gameplay, there are no additional menus unless the player loses all lives, in which case the game transitions to the end game screen.
@@ -25,7 +20,3 @@ During gameplay, there are no additional menus unless the player loses all lives
 When the player loses all lives, the game transitions to the end game or game over screen.
 The game over screen typically displays the player's final score, along with options to insert additional coins to continue playing or to return to the main menu.
 If the player achieves a high score, they may be prompted to enter their initials.
-
-# Settings/Configuration
-Some versions of Pac-Man may feature a settings menu accessible from the main menu.
-Settings may include options to adjust difficulty levels, sound settings, or other game-specific configurations.
