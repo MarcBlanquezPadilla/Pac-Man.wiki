@@ -1,1 +1,1 @@
-Welcome to the Pac-Man wiki!
+#Pac-Man
