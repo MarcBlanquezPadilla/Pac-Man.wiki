@@ -1,17 +1,17 @@
-* credit:
-* death_1:
-* death_2:
-* eat_fruit:
-* eat_ghost:
-* extended:
-* game_start:
-* intermission:
-* munch_1:
-* munch_2:
-* power_pellet:
-* retreating:
-* siren_1:
-* siren_2:
+* credit: while a credit it's inserted
+* death_1: while pacman die
+* death_2: while pacman die
+* eat_fruit: while pacman eat fruits
+* eat_ghost: while pacman eat ghost
+* extended: new high score
+* game_start: music that sounds while game starts.
+* intermission: Pac-Man chasing ghosts (cutscene)
+* munch_1: while pac-man eating
+* munch_2: while pac-man eating
+* power_pellet: while pacman it's powered up
+* retreating: ghost eyes back to their base
+* siren_1: playing all time during the gameplay, in exception when retreating and pacman powered up.
+* siren_2: 
 * siren_3:
 * siren_4:
 * siren_5:
