@@ -27,7 +27,11 @@ The game continues until Pac-Man either successfully clears all the dots from th
 ## Index
 
 * [General analysis](https://github.com/MarcBlanquezPadilla/Pac-Man/wiki/General-analysis)
+
 * [Design](https://github.com/MarcBlanquezPadilla/Pac-Man/wiki/Design)
+
 * [UI](https://github.com/MarcBlanquezPadilla/Pac-Man/wiki/UI)
+
 * [Audio](https://github.com/MarcBlanquezPadilla/Pac-Man/wiki/Audio)
+
 * [Art](https://github.com/MarcBlanquezPadilla/Pac-Man/wiki/Art)
