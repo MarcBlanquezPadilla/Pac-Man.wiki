@@ -3,9 +3,6 @@ In the original arcade version of Pac-Man, the workflow of menus typically invol
 # Title Screen/Attract Mode:
 Upon starting the game or after a period of inactivity, the title screen or attract mode is displayed. This screen typically showcases the game's title, Pac-Man logo, and possibly a demonstration of gameplay.
 Attract mode serves to attract players to the game by showcasing its features and gameplay mechanics.
-<iframe width="560" height="315" src="https://www.youtube.com/watch?v=W5yeZSOEFq4" title="YouTube video player"
-frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;
-picture-in-picture" allowfullscreen></iframe>
 
 # Main Menu:
 After inserting coins or pressing the start button, players are presented with the main menu.
