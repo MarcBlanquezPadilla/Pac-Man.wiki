@@ -13,5 +13,7 @@ Over time, Pac-Man's concept art has evolved to include variations in level desi
 
 ## Sprites
 ![PAC (1)](https://github.com/MarcBlanquezPadilla/Pac-Man/assets/159763186/75712814-034a-4860-9399-08e95f0fae47)
+<br>
 ![PAC (2)](https://github.com/MarcBlanquezPadilla/Pac-Man/assets/159763186/be3104cd-8274-4b07-bc84-186a3c9db14d)
+<br>
 ![PAC 1](https://github.com/MarcBlanquezPadilla/Pac-Man/assets/159763186/e24d175a-9b01-416a-b301-3c9adc3e3a29)
