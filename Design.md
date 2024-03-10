@@ -47,6 +47,7 @@ The differences between levels, while subtle, contribute to the game's progressi
 * **Intermission Screens:** In-between certain levels, Pac-Man features humorous intermission screens that provide brief animations or insights into the game's characters and story. These intermissions offer breaks between gameplay segments and add charm to the overall experience.
 
 # Gameplay
+In Pac-Man, the gameplay mechanics are relatively simple yet engaging, making it a timeless classic in the world of video games. Here's a breakdown of how the player interacts with the game and the key elements involved:
 
 ## Characters:
 1. Pac-Man:
