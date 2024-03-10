@@ -29,4 +29,4 @@ When the player dies, an animation starts in which Pacman disappears and the tex
 # SpriteSheet
 The UI sprite sheet is included and is the same as the gameplay sprite sheet.
 
-![SpriteSheet](https://i.pinimg.com/474x/73/87/33/738733b3d7ff97e118b8ba60a5a13756.jpg)
+![Sprite Sheet](https://github.com/MarcBlanquezPadilla/Pac-Man/assets/102283326/0579db44-dafb-48e8-9a11-8adcc4e9d9d5)
