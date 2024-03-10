@@ -11,6 +11,7 @@ Start Game: Initiates gameplay.
 High Scores: Displays the highest scores achieved by players.
 Instructions: Provides basic instructions or tips on how to play the game.
 Settings: Allows players to adjust settings such as difficulty level or sound volume.
+
 ![Pac-Man Main Menu](https://fs-prod-cdn.nintendo-europe.com/media/images/06_screenshots/games_5/virtual_console_nintendo_3ds_4/3dsvirtualconsole_pacman_nes/3DSVirtualConsole_NES_PacMan_01.bmp)
 
 # High Scores:
