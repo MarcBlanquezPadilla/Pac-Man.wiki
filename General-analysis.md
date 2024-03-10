@@ -35,6 +35,7 @@ The original Pac-Man arcade machine, released in 1980, operated on relatively si
 # History of the game
 
 Pac-Man, the beloved arcade classic, was the brainchild of Toru Iwatani, a visionary Japanese video game designer employed by Namco (now Bandai Namco Entertainment). Iwatani's inspiration stemmed from a desire to create a game that would resonate with a broader audience beyond the predominantly male demographic of arcade gamers during the late 1970s and early 1980s.
+![Atari 2600](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2020/06/toru-iwatani-1970683.jpg?tf=3840x)
 
 Debuting in Japanese arcades in May 1980, Pac-Man swiftly captured the imagination of players worldwide. Its simple yet captivating gameplay struck a chord, propelling it to instant stardom and laying the groundwork for a cultural phenomenon that endures to this day.
 
