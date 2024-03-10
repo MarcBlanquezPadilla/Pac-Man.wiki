@@ -13,3 +13,5 @@ Pac-Man's success transcends mere sales figures; it has become a cultural phenom
 Pac-Man's influence extends beyond gaming, permeating popular culture with appearances in television shows, merchandise, and even a hit song. Its iconic characters and simple yet addictive gameplay have earned Pac-Man numerous awards and accolades, solidifying its status as a true classic.
 
 From the bustling arcades of the 1980s to modern gaming platforms like Steam and mobile devices, Pac-Man's enduring appeal remains as strong as ever. Its legacy continues to inspire new generations of gamers, ensuring that Pac-Man will forever hold a special place in the hearts of players worldwide.
+
+# Technical profile
