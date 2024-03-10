@@ -35,6 +35,7 @@ The differences between levels, while subtle, contribute to the game's progressi
 * **Ghosts' Behavior and Speed:** While the basic behavior patterns of Blinky, Pinky, Inky, and Clyde remain consistent, the ghosts' speed and aggressiveness may increase as players progress through levels. Ghosts may become faster or exhibit more unpredictable movements, adding complexity and challenge.
 
 * **Fruit Appearance:** Bonus fruit occasionally appears in the maze, providing additional points when collected by Pac-Man. The type of fruit and its timing vary between levels, offering opportunities for extra points and strategic decisions.
+![Pac-Man Fruits](https://www.pngitem.com/pimgs/m/15-154688_pacman-fruit-png-pac-man-fruit-transparent-png.png)
 
 * **Difficulty Scaling:** Overall difficulty tends to increase gradually as players advance through levels. Challenges may intensify with more intricate maze layouts, faster ghost speeds, and higher point requirements for extra lives.
 
