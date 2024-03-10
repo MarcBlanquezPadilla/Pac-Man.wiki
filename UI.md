@@ -1,24 +1,17 @@
-# Main Menu
-
-
-
-![Pac-Man Main Menu](https://fs-prod-cdn.nintendo-europe.com/media/images/06_screenshots/games_5/virtual_console_nintendo_3ds_4/3dsvirtualconsole_pacman_nes/3DSVirtualConsole_NES_PacMan_01.bmp)
-
 In the original arcade version of Pac-Man, the workflow of menus typically involves several key screens that help manage the game experience for players. Here's a breakdown of the common menus in Pac-Man:
 
 # Title Screen/Attract Mode:
-
 Upon starting the game or after a period of inactivity, the title screen or attract mode is displayed. This screen typically showcases the game's title, Pac-Man logo, and possibly a demonstration of gameplay.
 Attract mode serves to attract players to the game by showcasing its features and gameplay mechanics.
 
 # Main Menu:
-
 After inserting coins or pressing the start button, players are presented with the main menu.
 The main menu usually includes options such as:
 Start Game: Initiates gameplay.
 High Scores: Displays the highest scores achieved by players.
 Instructions: Provides basic instructions or tips on how to play the game.
 Settings: Allows players to adjust settings such as difficulty level or sound volume.
+![Pac-Man Main Menu](https://fs-prod-cdn.nintendo-europe.com/media/images/06_screenshots/games_5/virtual_console_nintendo_3ds_4/3dsvirtualconsole_pacman_nes/3DSVirtualConsole_NES_PacMan_01.bmp)
 
 # High Scores:
 Accessing the high scores menu displays a list of top scores achieved by players.
