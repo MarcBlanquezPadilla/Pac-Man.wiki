@@ -19,6 +19,6 @@ During gameplay, only lives and high score are shown at the top, there are no ad
 ![Gameplay](https://i.ytimg.com/vi/dScq4P5gn4A/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH0AoAC4AOKAgwIABABGBkgFCh_MA8=&rs=AOn4CLAFvX8pQwXVCam30pAwAs9zURHc0A)
 
 # End Game/GameOver
-When the player dies, an animation starts in which Pacman disappears and the text game over appears in the center of the screen. The player is then redirected to the main menu.
+When the player dies, an animation starts in which Pacman disappears and the text game over appears in the center of the screen. The player then redirected to the main menu.
 
 ![Game Over](https://github.com/MarcBlanquezPadilla/Pac-Man/assets/102283326/04c68b3b-f604-4477-a4e7-eb7a4252d842)
