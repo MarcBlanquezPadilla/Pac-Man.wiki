@@ -1,4 +1,8 @@
-[Here](https://github.com/MarcBlanquezPadilla/Pac-Man/tree/main/Sounds) you can find all the audios in the Pac-Man game.
+Here's a list of the audio elements found in a Pac-Man game:
+
+[Audios in WAV](https://github.com/MarcBlanquezPadilla/Pac-Man/tree/main/Sounds/WAV%20format)
+
+[Audios in OGG](https://github.com/MarcBlanquezPadilla/Pac-Man/tree/main/Sounds/WAV%20format)
 
 Each audio is played in the following circumstance:
 
