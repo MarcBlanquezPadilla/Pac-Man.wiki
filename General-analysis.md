@@ -33,16 +33,12 @@ The original Pac-Man arcade machine, released in 1980, operated on relatively si
 ![PacMan Arcade Machine](https://www.gameroomshop.com/cdn/shop/products/Namco-Pac-Man-Arcade-Party-13-Games-Full-Size-Cabinet-Home-Edition-26-Monitor-Ms_-Pac-Man-Galaga-5.jpg?v=1658335513)
 
 # History of the game
-Original Creators:
 Pac-Man, the beloved arcade classic, was created by Toru Iwatani, a Japanese video game designer working for Namco (now Bandai Namco Entertainment). Iwatani conceptualized Pac-Man as a game that would appeal to a broader audience beyond the predominantly male demographic of arcade gamers at the time.
 
-Release Date:
-Pac-Man made its debut in May 1980 in Japanese arcades. It quickly captured the hearts and minds of players worldwide, becoming an instant sensation and laying the foundation for a cultural phenomenon that continues to endure to this day.
+Made its debut in May 1980 in Japanese arcades. It quickly captured the hearts and minds of players worldwide, becoming an instant sensation and laying the foundation for a cultural phenomenon that continues to endure to this day.
 
-Hardware:
 The original Pac-Man arcade machine ran on custom-designed hardware developed by Namco specifically for the game. This hardware featured specialized circuits for rendering graphics, generating sound effects, and handling player input. Despite its modest technical specifications by modern standards, the Pac-Man arcade machine delivered an engaging and addictive gaming experience that resonated with audiences worldwide.
 
-History of Versions:
 Following its arcade debut, Pac-Man saw numerous adaptations and versions across a variety of gaming platforms. Some notable versions include:
 
 Ms. Pac-Man (1981): Considered one of the greatest arcade games of all time, Ms. Pac-Man introduced new mazes, enhanced gameplay mechanics, and increased complexity, further solidifying Pac-Man's status as a cultural icon.
@@ -51,7 +47,6 @@ Pac-Man for Home Consoles: Pac-Man was ported to numerous home gaming consoles a
 
 Mobile and Digital Platforms: With the advent of digital distribution platforms and mobile gaming, Pac-Man has found new life on smartphones, tablets, and online platforms. Various adaptations and remakes of Pac-Man have been released, offering new generations of players the opportunity to experience the timeless appeal of this iconic game.
 
-Cultural Impact:
 Pac-Man's influence extends far beyond the realm of gaming. The game has become a cultural phenomenon, inspiring a wide range of merchandise, animated television shows, and even a hit song. Its iconic characters, catchy music, and simple yet addictive gameplay have left an indelible mark on popular culture, cementing Pac-Man's status as one of the most recognizable and beloved video game franchises of all time.
 
 In conclusion, Pac-Man's enduring legacy is a testament to its innovative design, timeless appeal, and cultural significance. From its humble beginnings in Japanese arcades to its continued relevance in the digital age, Pac-Man remains a shining example of the transformative power of video games and a cherished part of gaming history.
