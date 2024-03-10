@@ -49,7 +49,7 @@ The differences between levels, while subtle, contribute to the game's progressi
 # Gameplay
 In Pac-Man, the gameplay mechanics are relatively simple yet engaging, making it a timeless classic in the world of video games. Here's a breakdown of how the player interacts with the game and the key elements involved:
 
-## Characters:
+## Characters
 1. Pac-Man:
 * Description: Controlled by the player, Pac-Man navigates the maze and consumes dots.
 * Events: Player inputs (arrow keys, joystick movements) control Pac-Man's movements.
@@ -60,7 +60,7 @@ In Pac-Man, the gameplay mechanics are relatively simple yet engaging, making it
 * Events: Ghost AI determines their movements based on Pac-Man's position and predefined patterns.
 * Actions: Ghosts move through the maze, changing directions and chasing Pac-Man strategically.
 
-## Room Objects:
+## Room Objects
 1. Maze Walls:
 * Description: Form the boundaries of the maze and obstruct Pac-Man and ghosts.
 * Events: Maze walls block movement for Pac-Man and ghosts, influencing their navigation.
@@ -76,7 +76,7 @@ In Pac-Man, the gameplay mechanics are relatively simple yet engaging, making it
 * Events: Pac-Man collects power pellets upon contact, triggering a temporary power-up state.
 * Actions: Eating power pellets turns ghosts vulnerable, allowing Pac-Man to eat them for extra points.
 
-## Game Flow:
+## Game Flow
 Level Progression:
 * Description: Pac-Man progresses through levels by eating dots and avoiding ghosts.
 * Events: Level completion occurs when all dots are eaten or when Pac-Man loses all lives.
