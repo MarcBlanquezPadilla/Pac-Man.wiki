@@ -20,4 +20,4 @@ The game continues until Pac-Man either successfully clears all the dots from th
 **Github**: [Fredi223](https://github.com/Fredi223)
 
 [ROLES]: Marc Blánquez Padilla
-``**Github**: [MarcBlanquezPadilla](https://github.com/MarcBlanquezPadilla)
+**Github**: [MarcBlanquezPadilla](https://github.com/MarcBlanquezPadilla)
