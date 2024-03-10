@@ -16,10 +16,10 @@ The game continues until Pac-Man either successfully clears all the dots from th
 ![Pacman GIF](https://j.gifs.com/mLG3kz.gif)
 
 ## Members
-[ROLES]: Albert Frederic Bailén Ruesca
+**[ROLES]**: Albert Frederic Bailén Ruesca
 
-**Github**: [Fredi223](https://github.com/Fredi223)
+* **Github**: [Fredi223](https://github.com/Fredi223)
 
-[ROLES]: Marc Blánquez Padilla
+**[ROLES]**: Marc Blánquez Padilla
 
-**Github**: [MarcBlanquezPadilla](https://github.com/MarcBlanquezPadilla)
+* **Github**: [MarcBlanquezPadilla](https://github.com/MarcBlanquezPadilla)
