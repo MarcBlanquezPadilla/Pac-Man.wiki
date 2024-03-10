@@ -75,12 +75,6 @@ The differences between levels, while subtle, contribute to the game's progressi
 * Events: Pac-Man collects power pellets upon contact, triggering a temporary power-up state.
 * Actions: Eating power pellets turns ghosts vulnerable, allowing Pac-Man to eat them for extra points.
 
-## Controller Objects:
-Input Devices:
-* Description: Keyboards, joysticks, or gamepads used by the player to control Pac-Man.
-* Events: Player inputs (arrow keys, joystick movements) trigger movements and actions for Pac-Man.
-* Actions: Transmit player input to the game engine, influencing Pac-Man's movements and interactions.
-
 ## Game Flow:
 Level Progression:
 * Description: Pac-Man progresses through levels by eating dots and avoiding ghosts.
