@@ -4,3 +4,16 @@ The narrative structure of Pac-Man's background storyline is elegantly simple, y
 In the vibrant world of Pac-Man, players are introduced to a whimsical yet perilous realm a maze filled with dots and inhabited by our protagonist, Pac-Man, and a colorful cast of ghosts.
 
 Pac-Man, a jovial yellow circle with an insatiable appetite, finds himself in a labyrinthine environment teeming with dots that serve as his sustenance. His mission is clear: to traverse the maze, consuming as many dots as possible while evading the relentless pursuit of the ghosts Blinky, Pinky, Inky, and Clyde.
+
+## Characters
+
+* **PacMan:** At first glance, Pac-Man is a yellow, circular character with a triangular wedge cut out, resembling a mouth. His design is minimalist yet instantly recognizable, making him one of the most iconic characters in video game history.
+Despite his simple appearance, Pac-Man has a distinct personality. He exudes cheerfulness and determination as he navigates through maze-like levels, munching on dots and avoiding the colorful ghosts that populate his world.
+
+* **Blinky (Red):** Also known as Shadow, Blinky is the leader of the ghost pack. He is aggressive and relentless in his pursuit of Pac-Man, often taking the most direct path towards him. Blinky's behavior adds a sense of urgency to the game, as players must constantly be aware of his movements to avoid being caught.
+
+* **Pinky (Pink):** Known as Speedy, Pinky exhibits a more strategic approach compared to Blinky. She also chases Pac-Man but tends to position herself ahead of Pac-Man's anticipated path. This means that Pinky often tries to ambush Pac-Man by cutting him off at intersections or attempting to flank him from unexpected angles.
+
+* **Inky (Cyan):** Also called Bashful, Inky adds an element of unpredictability to the game. Inky's movements can be erratic, and he may sometimes team up with Blinky in their pursuit of Pac-Man. However, Inky's behavior can also be influenced by the position of Pac-Man and Pinky, making him less predictable than the other ghosts.
+
+* **Clyde (Orange):** Referred to as Pokey, Clyde is the most unpredictable of the ghosts. While he generally joins the chase like the others, he occasionally exhibits moments of hesitation and randomness in his movements. Clyde's behavior can catch players off guard, adding an element of surprise to the gameplay.
