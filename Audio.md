@@ -1,1 +1,15 @@
-Audio
+* credit:
+* death_1:
+* death_2:
+* eat_fruit:
+* eat_ghost:
+* extended:
+* game_start:
+* intermission:
+* munch_1:
+* munch_2:
+* power_pellet:
+* retreating:
+* siren_1:
+* siren_1:
+* siren_1:
