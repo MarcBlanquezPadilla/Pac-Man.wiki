@@ -11,4 +11,5 @@ However, the gameplay is not without challenges. Ghosts, colorful and mischievou
 To aid Pac-Man in his quest, players can strategically eat power pellets located in the corners of the maze. When consumed, these power pellets temporarily empower Pac-Man, allowing him to turn the tables on the ghosts by turning them blue and vulnerable. During this time, Pac-Man can devour the ghosts for extra points.
 
 The game continues until Pac-Man either successfully clears all the dots from the maze or loses all of his lives to the ghosts' relentless pursuit. With its simple yet addictive gameplay mechanics, vibrant graphics, and memorable characters, Pac-Man has left an indelible mark on the gaming industry and remains a beloved classic among players of all ages.
+
 ![Pacman GIF](https://j.gifs.com/mLG3kz.gif)
