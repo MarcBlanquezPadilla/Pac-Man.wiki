@@ -30,6 +30,8 @@ The differences between levels, while subtle, contribute to the game's progressi
 
 * **Maze Layout:** Each level features a unique maze layout with varying patterns of corridors, intersections, and dots. While the overall structure remains similar, slight modifications in maze design can impact gameplay strategies.
 
+![Pac-Man Bug](https://hips.hearstapps.com/hmg-prod/images/pacmanmazes-1603133061.jpg?crop=0.888888888888889xw:1xh;center,top&resize=1200:*)
+
 * **Number and Arrangement of Dots:** The number and arrangement of dots (or "pac-dots") vary from one level to another. Some levels may have more dots than others, and their placement can influence the player's route and timing in clearing the maze.
 
 * **Introduction of Power Pellets:** Power pellets, which grant Pac-Man temporary invincibility and turn ghosts blue, are strategically placed throughout the maze. The introduction and placement of power pellets may differ between levels, affecting the player's ability to clear paths and eat ghosts.
