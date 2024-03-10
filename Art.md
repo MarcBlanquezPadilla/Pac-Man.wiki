@@ -14,4 +14,4 @@ Over time, Pac-Man's concept art has evolved to include variations in level desi
 ## Sprites
 The game starts with the ghosts in the center of the map, all are trapped except the red ghost (Blinky) that starts being free, the ghosts will come out progressively, starting with the pink one (Pinky) then the blue one (Inky) and finally the orange one (Clyde). While all this happens we will have Pac-Man that will appear in the bottom zone of the map and will begin to eat points and run away from the ghosts progressively.
 
-![PAC (2)](https://github.com/MarcBlanquezPadilla/Pac-Man/blob/main/Sprites/SpriteSheet.png)(https://github.com/MarcBlanquezPadilla/Pac-Man/blob/main/Sprites/SpriteSheet.png)
+![SpriteSheet](https://github.com/MarcBlanquezPadilla/Pac-Man/blob/main/Sprites/SpriteSheet.png)
