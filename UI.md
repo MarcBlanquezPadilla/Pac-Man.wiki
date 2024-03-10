@@ -10,11 +10,14 @@ Attract mode serves to attract players to the game by showcasing its features an
 After inserting coins or pressing the start button, players are presented with the main menu.
 The main menu shows hight scores, and includes options such as "Press Start Button" that initiates gameplay.
 
-![Pac-Man Main Menu](https://github.com/MarcBlanquezPadilla/Pac-Man/blob/main/WikiFiles/MainMenu.png?raw=true)
+![Main Menu](https://github.com/MarcBlanquezPadilla/Pac-Man/blob/main/WikiFiles/MainMenu.png?raw=true)
 
 # Gameplay
 Once the player selects "Start Game" from the main menu, the gameplay begins.
 During gameplay, only lives and high score are shown at the top, there are no additional menus unless the player loses all lives, in which case the game transitions to the end game screen.
+
+![Gameplay](https://github.com/MarcBlanquezPadilla/Pac-Man/assets/102283326/d7a00361-4e0e-420f-8144-5d525f5aa88b)
+
 
 # End Game/GameOver
 When the player loses all lives, the game transitions to the end game or game over screen.
