@@ -19,3 +19,5 @@ Despite his simple appearance, Pac-Man has a distinct personality. He exudes che
 * **Clyde (Orange):** Referred to as Pokey, Clyde is the most unpredictable of the ghosts. While he generally joins the chase like the others, he occasionally exhibits moments of hesitation and randomness in his movements. Clyde's behavior can catch players off guard, adding an element of surprise to the gameplay.
 
 ![Pac-Man Characters](https://nickcassway.com/designblog/wp-content/uploads/2019/01/SB00.jpg)
+
+# Analysis of each level
